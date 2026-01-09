@@ -1,4 +1,4 @@
-# Chat Application
+# Demo Chat Application
 
 A real-time chat application with support for 1-on-1 and group conversations. Features an iMessage-style user interface with instant message delivery, typing indicators, and persistent message history.
 
